@@ -1,0 +1,10 @@
+// Created: 29.12.2026 by Xomagat
+
+use random;
+
+// Example exported function for this library.
+define test() -> string
+    return "Hello from test!";
+
+define rng() -> long
+    return randl(LONG_MIN, LONG_MAX);

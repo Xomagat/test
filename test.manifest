@@ -1,0 +1,19 @@
+# test manifest
+# This manifest is written manually (do not use --emit-manifest for full libs).
+#
+# How to use:
+# 1. Write your FAB# code in main.fab.
+# 2. Build with: fabi compile (uses command from run.json).
+# 3. Add exported symbols to this .manifest file.
+# 4. Commit/publish the bin/ folder (.lib/.a + .manifest).
+#
+# Manifest format examples:
+# const PI double 3.14159
+# hello   fab_hello   string :
+# add     fab_add     int    : int, int
+# ClassName.method  fab_method  void : ClassName, int
+#
+# NOTE: symbol names must match symbols produced by your compiled library.
+
+test test string :
+rng  rng  long   :

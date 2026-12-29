@@ -1,0 +1,8 @@
+{
+  "name": "test",
+  "command": {
+    "win": "fab -c main.fab -o bin/test.obj && lar -rc bin/test.lib bin/test.obj && del bin\\test.obj",
+    "lin": "fab -c main.fab -o bin/test.o && lar -rc bin/test.a bin/test.o && rm bin/test.o"
+  },
+  "libs": []
+}
